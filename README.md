@@ -4,6 +4,10 @@ A small, readable example of sensor fusion for autonomous systems: project
 LiDAR points into a camera image, then estimate the distance to each 2D
 detection (car, pedestrian, …) from the points that fall inside its box.
 
+![Fusion demo](examples/fusion_demo.png)
+
+
+
 Built as a learning/portfolio project. The scene is synthetic, so it runs
 anywhere with no dataset download.
 
